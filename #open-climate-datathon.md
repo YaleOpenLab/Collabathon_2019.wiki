@@ -2,7 +2,7 @@ Getting started:
  open-climate-datathon
 1. Click on [this link for discord](https://discord.gg/P7nhjjt) self invite. If you don't already have a discord account... after clicking on verify, come back to this original link and click again to get into the channel.
 
-2. [CoMakery - Open Climate Datathon](https://www.comakery.com/projects/224)
+2. [CoMakery - Open Climate Datathon](https://www.comakery.com/projects/224) : For this prompt there are not many tasks made. If you are interested in working on this meet with Steven Ettinger at the Los Angeles node or find him on discord. We're interested in knowing what skills are available.
 
 3. [Github repo for all code commits](https://github.com/YaleOpenLab/Collabathon_2019)
 
