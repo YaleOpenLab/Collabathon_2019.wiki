@@ -1,3 +1,3 @@
 ### Getting Started
 
-1. Click [here](https://discord.gg/mpfyEz) to discourse self invite. After clicking on verify, go back to the original link and click again.
+1. Click [on this link for disocord](https://discord.gg/mpfyEz) self invite. After clicking on verify, go back to the original link and click again.
