@@ -2,7 +2,7 @@
 
 1. Click [on this link for discord](https://discord.gg/xw8Bu4g) self invite. If you don't already have a discord account, after clicking on the verify link sent to your mail, go back to the original link and click again. Channel name #consumer-disclosure-contracts
 
-2. [CoMakery - Open Climate Datathon](https://www.comakery.com/projects/234)
+2. [CoMakery - Open Climate Datathon](https://www.comakery.com/projects/234) This shows all the tasks for the prompt. For specific tasks check the [Project board](https://www.linkedin.com/in/blessingebowe/)
 
 3. [Github repo for all code commits](https://github.com/YaleOpenLab/Collabathon_2019)
 
