@@ -6,7 +6,7 @@ Some important links
 
      [#open-climate-datathon](wiki/%23open-climate-datathon)
 
-     [#consumer-disclosure](wiki/%23consumer-disclosure)
+     [#consumer-disclosure-contracts](wiki/%23consumer-disclosure-contracts)
 
 
 
