@@ -1,6 +1,6 @@
 ### Getting Started
 
-1. Click [on this link for discord](https://discord.gg/xw8Bu4g) self invite. After clicking on verify, go back to the original link and click again. Channel name #consumer-disclosure-contracts
+1. Click [on this link for discord](https://discord.gg/xw8Bu4g) self invite. If you don't already have a discord account, after clicking on the verify link sent to your mail, go back to the original link and click again. Channel name #consumer-disclosure-contracts
 
 2. [CoMakery - Open Climate Datathon](https://www.comakery.com/projects/234)
 
