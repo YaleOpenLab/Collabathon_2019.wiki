@@ -4,7 +4,7 @@ Some important links
 
 * Getting Started
 
-     #open-climate-datathon
+     [#open-climate-datathon](/%23open-climate-datathon)
 
      #consumer-disclosure
 
