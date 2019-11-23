@@ -1,6 +1,6 @@
 Getting started:
  open-climate-datathon
-1. Click on [this link for discord](https://discord.gg/P7nhjjt) self invite. After clicking on verify, go back to original link and click again.
+1. Click on [this link for discord](https://discord.gg/P7nhjjt) self invite. If you don't already have a discord account... after clicking on verify, come back to this original link and click again to get into the channel.
 
 2. [CoMakery - Open Climate Datathon](https://www.comakery.com/projects/224)
 
